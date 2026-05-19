@@ -1,1 +1,40 @@
 # projeto
+
+# Sistema de Média de Alunos
+
+Projeto desenvolvido utilizando Node.js e Express.
+
+## Funcionalidades
+
+- Cadastro de alunos
+- Cálculo automático da média
+- Definição da situação:
+  - Aprovado
+  - Exame Final
+  - Reprovado
+- Armazenamento com localStorage
+- Exibição em tabela
+
+## Regras de negócio
+
+- Média >= 6 → Aprovado
+- Média >= 2 e < 6 → Exame Final
+- Média < 2 → Reprovado
+
+## Tecnologias
+
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Express
+
+## Integrantes da equipe
+
+- Nome Integrante 
+
+## Como executar
+
+```bash
+npm install
+npm start
